@@ -1,5 +1,3 @@
-# Muhammad Abubakar
-
 **Software Engineer | Backend Development | JavaScript & Node.js**
 
 I’m a Software Engineering student focused on becoming a strong, well-rounded software engineer. I’m interested in designing, building, testing, and maintaining software that solves real problems, with a focus on backend development and APIs.
