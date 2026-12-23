@@ -78,18 +78,6 @@ ONE_SENTENCE_DESCRIPTION
 - **Links:** [Repository](https://github.com/m-ambursa/REPO_NAME) · [Live demo](https://DEMO_URL)
 -->
 
-## GitHub activity
-
-<!-- These cards are files in this repository, refreshed daily by .github/workflows/profile-stats.yml.
-     If a refresh fails, the last good version stays in place. -->
-<p>
-  <img src="./profile/stats.svg" alt="GitHub contribution statistics">
-  <img src="./profile/top-langs.svg" alt="Most used languages in public repositories">
-  <img src="./profile/streak.svg" alt="Contribution streak">
-</p>
-
-![Profile views](https://komarev.com/ghpvc/?username=m-ambursa&style=flat-square&color=21262D&label=Profile+views)
-
 ## Currently exploring
 
 - **Advanced LLM engineering:** retrieval-augmented generation, evaluation, structured output
