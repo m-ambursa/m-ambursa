@@ -8,7 +8,7 @@ The problems I like most sit where a model meets a real business process. The ou
 
 ## About me
 
-I'm a software engineering student specializing in artificial intelligence and LLMs, based in Abuja, Nigeria. I also run [NexCove](https://www.nexcove.xyz), a small engineering studio that helps businesses adopt software and automation they will actually use.
+I'm a software engineering student specializing in artificial intelligence and LLMs, based in Abuja, Nigeria. I also run [Nexcove](https://www.nexcove.xyz), a small engineering studio that helps businesses adopt software and automation they will actually use.
 
 Most of my work is backend-first: data models, payments, background jobs and access control. I bring the same habits to AI. A model call is a dependency like any other, so it gets limits, a fallback and a clear reason to be there.
 
